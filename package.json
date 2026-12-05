@@ -7,7 +7,7 @@
     "dev": "turbo run dev"
   },
   "dependencies": {
-    "@9gustin/react-notion-render": "3.11.3",
+    "@9gustin/react-notion-render": "3.11.4",
     "@mdx-js/react": "3.0.1",
     "@next/mdx": "14.2.3",
     "@notionhq/client": "2.2.15",
